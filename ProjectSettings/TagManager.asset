@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Background
+  - Obstacle
+  - Ground
+  - Fake Obstacle
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Text
+  - Water
+  - UI
+  - Ground
+  - Obstacle
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3663769739
+    locked: 0
+  - name: Foreground
+    uniqueID: 4052952573
+    locked: 0
+  - name: Character
+    uniqueID: 1572791805
+    locked: 0
+  - name: Items
+    uniqueID: 802996461
+    locked: 0
+  - name: Texts
+    uniqueID: 3502913127
+    locked: 0
+  m_RenderingLayers:
+  - Default
